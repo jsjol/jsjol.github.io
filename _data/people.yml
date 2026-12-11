@@ -66,7 +66,7 @@ co_supervised:
   - name: "Abbe Tanndal"
     website: "https://www.uu.se/en/contact-and-organisation/staff?query=N23-1439"
     image: abbe.jpg
-    description: "Multimodal characterization of battery electrode interfaces"
+    description: "Multimodal machine learning for characterization of battery electrode interfaces"
 
 alumni_phd:
   - name: "Jackie Yik"
