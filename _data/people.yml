@@ -63,6 +63,10 @@ co_supervised:
     website: "https://www.uu.se/en/contact-and-organisation/staff?query=N24-2518"
     image: hampus.jpg
     description: "Machine learning for analysis and optimization of microstructures for green hydrogen production"
+  - name: "Abbe Tanndal"
+    website: "https://www.uu.se/en/contact-and-organisation/staff?query=N23-1439"
+    image: abbe.jpg
+    description: "Multimodal characterization of battery electrode interfaces"
 
 alumni_phd:
   - name: "Jackie Yik"
