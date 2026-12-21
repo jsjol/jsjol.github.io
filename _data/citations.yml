@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-16'
+  last_updated: '2026-12-21'
 papers:
   AlF2g-YAAAAJ:08ZZubdj9fEC:
     citations: 0
@@ -34,7 +34,7 @@ papers:
     title: Generation of realizable radiotherapy plans
     year: '2022'
   AlF2g-YAAAAJ:4JMBOYKVnBMC:
-    citations: 463
+    citations: 467
     title: 'Learn2Reg: comprehensive multi-task medical image registration challenge, dataset and evaluation in the era of deep learning'
     year: '2022'
   AlF2g-YAAAAJ:4OULZ7Gr8RgC:
@@ -74,7 +74,7 @@ papers:
     title: A computational framework for efficient porosity analysis and process parameter optimization in powder bed fusion with laser beam
     year: '2026'
   AlF2g-YAAAAJ:BqipwSGYUEgC:
-    citations: 55
+    citations: 57
     title: 'Neural incomplete factorization: learning preconditioners for the conjugate gradient method'
     year: '2024'
   AlF2g-YAAAAJ:D03iK_w7-QYC:
@@ -118,7 +118,7 @@ papers:
     title: Personalized Privacy Amplification via Importance Sampling
     year: '2025'
   AlF2g-YAAAAJ:L8Ckcad2t8MC:
-    citations: 14
+    citations: 15
     title: Learning a deformable registration pyramid
     year: '2021'
   AlF2g-YAAAAJ:LPZeul_q3PIC:
@@ -126,7 +126,7 @@ papers:
     title: "Probabilistic Zeeman-Doppler imaging of stellar magnetic fields-I. Analysis of \u03C4 Scorpii in the weak-field limit"
     year: Unknown Year
   AlF2g-YAAAAJ:M3NEmzRMIkIC:
-    citations: 499
+    citations: 502
     title: Image restoration with mean-reverting stochastic differential equations
     year: '2023'
   AlF2g-YAAAAJ:MXK_kJrjxJIC:
@@ -134,7 +134,7 @@ papers:
     title: System and method for automatic treatment planning
     year: '2018'
   AlF2g-YAAAAJ:NMxIlDl6LWMC:
-    citations: 281
+    citations: 282
     title: 'Refusion: Enabling large-size realistic image restoration with latent-space diffusion models'
     year: '2023'
   AlF2g-YAAAAJ:NaGl4SEjCO4C:
@@ -162,7 +162,7 @@ papers:
     title: 'NUQ: A noise metric for diffusion MRI via uncertainty discrepancy quantification'
     year: '2022'
   AlF2g-YAAAAJ:RGFaLdJalmkC:
-    citations: 46
+    citations: 47
     title: Ntire 2023 hr nonhomogeneous dehazing challenge report
     year: '2023'
   AlF2g-YAAAAJ:RYcK_YlVTxYC:
@@ -210,7 +210,7 @@ papers:
     title: "Motion\u2010compensated gradient waveforms for tensor\u2010valued diffusion encoding by constrained numerical optimization"
     year: '2021'
   AlF2g-YAAAAJ:YsMSGLbcyi4C:
-    citations: 4
+    citations: 5
     title: Method and system for calibration
     year: '2021'
   AlF2g-YAAAAJ:ZHo1McVdvXMC:
@@ -234,11 +234,11 @@ papers:
     title: Registration by tracking for sequential 2D MRI
     year: '2020'
   AlF2g-YAAAAJ:_xSYboBqXhAC:
-    citations: 25
+    citations: 26
     title: Learning incomplete factorization preconditioners for GMRES
     year: '2025'
   AlF2g-YAAAAJ:a0OBvERweLwC:
-    citations: 473
+    citations: 480
     title: Controlling Vision-Language Models for Multi-Task Image Restoration
     year: '2024'
   AlF2g-YAAAAJ:abG-DnoFyZgC:
@@ -274,7 +274,7 @@ papers:
     title: Generating patient specific pseudo-CT of the head from MR using atlas-based regression
     year: '2015'
   AlF2g-YAAAAJ:dfsIfKJdRG4C:
-    citations: 50
+    citations: 52
     title: Photo-realistic image restoration in the wild with controlled vision-language models
     year: '2024'
   AlF2g-YAAAAJ:dhFuZR0502QC:
@@ -332,7 +332,7 @@ papers:
   AlF2g-YAAAAJ:kRWSkSYxWN8C:
     citations: 1
     title: Interacting particle guidance for sampling reward-tilted generative priors
-    year: '2026'
+    year: '2027'
   AlF2g-YAAAAJ:l7t_Zn2s7bgC:
     citations: 5
     title: Exploring Modularity of Agentic Systems for Drug Discovery
@@ -402,7 +402,7 @@ papers:
     title: Learning to accelerate distributed ADMM using graph neural networks
     year: '2026'
   AlF2g-YAAAAJ:tS2w5q8j5-wC:
-    citations: 7
+    citations: 9
     title: Warm-starting active-set solvers using graph neural networks
     year: '2026'
   AlF2g-YAAAAJ:u-x6o8ySG0sC:
@@ -414,7 +414,7 @@ papers:
     title: Dose planning from MRI using machine learning for automatic segmentation of skull and air
     year: '2012'
   AlF2g-YAAAAJ:u9iWguZQMMsC:
-    citations: 58
+    citations: 60
     title: Accelerating aqueous electrolyte design with automated full-cell battery experimentation and Bayesian optimization
     year: '2025'
   AlF2g-YAAAAJ:uWQEDVKXjbEC:
