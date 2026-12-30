@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-28'
+  last_updated: '2026-12-30'
 papers:
   AlF2g-YAAAAJ:08ZZubdj9fEC:
     citations: 0
@@ -126,7 +126,7 @@ papers:
     title: "Probabilistic Zeeman-Doppler imaging of stellar magnetic fields-I. Analysis of \u03C4 Scorpii in the weak-field limit"
     year: Unknown Year
   AlF2g-YAAAAJ:M3NEmzRMIkIC:
-    citations: 509
+    citations: 510
     title: Image restoration with mean-reverting stochastic differential equations
     year: '2023'
   AlF2g-YAAAAJ:MXK_kJrjxJIC:
@@ -134,7 +134,7 @@ papers:
     title: System and method for automatic treatment planning
     year: '2018'
   AlF2g-YAAAAJ:NMxIlDl6LWMC:
-    citations: 283
+    citations: 284
     title: 'Refusion: Enabling large-size realistic image restoration with latent-space diffusion models'
     year: '2023'
   AlF2g-YAAAAJ:NaGl4SEjCO4C:
@@ -238,7 +238,7 @@ papers:
     title: Learning incomplete factorization preconditioners for GMRES
     year: '2025'
   AlF2g-YAAAAJ:a0OBvERweLwC:
-    citations: 489
+    citations: 490
     title: Controlling Vision-Language Models for Multi-Task Image Restoration
     year: '2024'
   AlF2g-YAAAAJ:abG-DnoFyZgC:
@@ -366,7 +366,7 @@ papers:
     title: Continuum radiotherapy treatment planning
     year: '2026'
   AlF2g-YAAAAJ:ns9cj8rnVeAC:
-    citations: 30
+    citations: 31
     title: Lens-to-lens bokeh effect transformation. NTIRE 2023 challenge report
     year: '2023'
   AlF2g-YAAAAJ:p2g8aNsByqUC:
@@ -430,7 +430,7 @@ papers:
     title: Bayesian uncertainty quantification in linear models for diffusion MRI
     year: '2018'
   AlF2g-YAAAAJ:vRqMK49ujn8C:
-    citations: 11
+    citations: 12
     title: 'ESS-Flow: Training-free guidance of flow-based models as inference in source space'
     year: '2026'
   AlF2g-YAAAAJ:wbdj-CoPYUoC:
